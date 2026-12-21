@@ -27,5 +27,5 @@ Professor: Danillo Roberto Pereira
 
 - Redes Neurais
     - Perceptron simples (1 neurônio)
-    - Adaline
+    - Adaline simples (1 neurônio)
     - Perceptron multicamadas
