@@ -25,6 +25,8 @@ Professor: Danillo Roberto Pereira
     - Classificação
     - Regressão
 
+- K-Médias (KMeans)
+
 - Redes Neurais
     - Perceptron simples (1 neurônio)
     - Adaline simples (1 neurônio)
