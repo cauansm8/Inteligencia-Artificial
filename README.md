@@ -24,3 +24,8 @@ Professor: Danillo Roberto Pereira
 - K-Vizinhos mais próximos (kNN)
     - Classificação
     - Regressão
+
+- Redes Neurais
+    - Perceptron simples (1 neurônio)
+    - Adaline
+    - Perceptron multicamadas
