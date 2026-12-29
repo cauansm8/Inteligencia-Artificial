@@ -31,3 +31,6 @@ Professor: Danillo Roberto Pereira
     - Perceptron simples (1 neurônio)
     - Adaline simples (1 neurônio)
     - Perceptron multicamadas
+
+- Computação Bioinspirada
+    - Particle Swarm Optimization (PSO)
